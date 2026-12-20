@@ -1,0 +1,777 @@
+{
+ "id": "autobahn",
+ "name": "Autobahn S",
+ "country": "Germany",
+ "type": "car",
+ "scale": 1.0,
+ "ground_y": -0.42,
+ "stats": {
+  "max_kmh": 1200,
+  "accel": 13,
+  "turn": 40,
+  "reverse_kmh": 350,
+  "brake": 34
+ },
+ "parts": [
+  {
+   "from": [
+    0.7,
+    -0.42,
+    1.339
+   ],
+   "to": [
+    0.94,
+    0.26,
+    1.761
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.7,
+    -0.291,
+    1.21
+   ],
+   "to": [
+    0.94,
+    0.131,
+    1.89
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.92,
+    -0.277,
+    1.353
+   ],
+   "to": [
+    0.96,
+    0.117,
+    1.747
+   ],
+   "block": "minecraft:iron_block",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.925,
+    -0.277,
+    1.353
+   ],
+   "to": [
+    0.965,
+    0.117,
+    1.747
+   ],
+   "block": "minecraft:light_gray_concrete",
+   "rotate": [
+    45,
+    0,
+    0
+   ],
+   "mirror": true
+  },
+  {
+   "from": [
+    0.94,
+    -0.141,
+    1.489
+   ],
+   "to": [
+    0.98,
+    -0.019,
+    1.611
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.7,
+    -0.42,
+    -1.561
+   ],
+   "to": [
+    0.94,
+    0.26,
+    -1.139
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.7,
+    -0.291,
+    -1.69
+   ],
+   "to": [
+    0.94,
+    0.131,
+    -1.01
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.92,
+    -0.277,
+    -1.547
+   ],
+   "to": [
+    0.96,
+    0.117,
+    -1.153
+   ],
+   "block": "minecraft:iron_block",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.925,
+    -0.277,
+    -1.547
+   ],
+   "to": [
+    0.965,
+    0.117,
+    -1.153
+   ],
+   "block": "minecraft:light_gray_concrete",
+   "rotate": [
+    45,
+    0,
+    0
+   ],
+   "mirror": true
+  },
+  {
+   "from": [
+    0.94,
+    -0.141,
+    -1.411
+   ],
+   "to": [
+    0.98,
+    -0.019,
+    -1.289
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.7,
+    -0.31,
+    -2.4
+   ],
+   "to": [
+    0.7,
+    -0.2,
+    2.4
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    -0.69,
+    -0.26,
+    -2.4
+   ],
+   "to": [
+    0.69,
+    0.4,
+    2.42
+   ],
+   "block": "minecraft:blue_concrete"
+  },
+  {
+   "from": [
+    -0.95,
+    -0.24,
+    -0.95
+   ],
+   "to": [
+    0.95,
+    0.52,
+    1.15
+   ],
+   "block": "minecraft:blue_concrete"
+  },
+  {
+   "from": [
+    0.7,
+    -0.31,
+    -1.0
+   ],
+   "to": [
+    0.96,
+    -0.2,
+    1.2
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.948,
+    -0.16,
+    1.108
+   ],
+   "to": [
+    0.956,
+    0.5,
+    1.132
+   ],
+   "block": "minecraft:blue_terracotta",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.948,
+    -0.16,
+    -0.432
+   ],
+   "to": [
+    0.956,
+    0.5,
+    -0.408
+   ],
+   "block": "minecraft:blue_terracotta",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.948,
+    0.36,
+    0.24
+   ],
+   "to": [
+    0.966,
+    0.4,
+    0.4
+   ],
+   "block": "minecraft:light_gray_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.948,
+    0.36,
+    -0.88
+   ],
+   "to": [
+    0.966,
+    0.4,
+    -0.72
+   ],
+   "block": "minecraft:light_gray_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.94,
+    -0.25,
+    1.9
+   ],
+   "to": [
+    0.94,
+    0.42,
+    2.44
+   ],
+   "block": "minecraft:blue_concrete"
+  },
+  {
+   "from": [
+    -0.86,
+    -0.2,
+    2.44
+   ],
+   "to": [
+    0.86,
+    0.36,
+    2.5
+   ],
+   "block": "minecraft:blue_concrete"
+  },
+  {
+   "from": [
+    0.55,
+    0.25,
+    1.1
+   ],
+   "to": [
+    0.95,
+    0.52,
+    1.95
+   ],
+   "block": "minecraft:blue_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.62,
+    0.43,
+    0.84
+   ],
+   "to": [
+    0.62,
+    0.53,
+    2.56
+   ],
+   "block": "minecraft:blue_concrete",
+   "rotate": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    -0.94,
+    0.4,
+    2.15
+   ],
+   "to": [
+    0.94,
+    0.5,
+    2.45
+   ],
+   "block": "minecraft:blue_concrete",
+   "rotate": [
+    12,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    -0.62,
+    0.05,
+    2.49
+   ],
+   "to": [
+    0.62,
+    0.3,
+    2.53
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    -0.6,
+    0.12,
+    2.53
+   ],
+   "to": [
+    0.6,
+    0.145,
+    2.545
+   ],
+   "block": "minecraft:iron_block"
+  },
+  {
+   "from": [
+    -0.6,
+    0.21,
+    2.53
+   ],
+   "to": [
+    0.6,
+    0.235,
+    2.545
+   ],
+   "block": "minecraft:iron_block"
+  },
+  {
+   "from": [
+    0.63,
+    0.24,
+    2.44
+   ],
+   "to": [
+    0.9,
+    0.32,
+    2.51
+   ],
+   "block": "minecraft:white_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.5,
+    -0.19,
+    2.49
+   ],
+   "to": [
+    0.5,
+    -0.06,
+    2.52
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    0.58,
+    -0.17,
+    2.45
+   ],
+   "to": [
+    0.84,
+    -0.07,
+    2.51
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.94,
+    -0.25,
+    -2.45
+   ],
+   "to": [
+    0.94,
+    0.5,
+    -1.65
+   ],
+   "block": "minecraft:blue_concrete"
+  },
+  {
+   "from": [
+    0.55,
+    0.25,
+    -1.75
+   ],
+   "to": [
+    0.95,
+    0.52,
+    -0.9
+   ],
+   "block": "minecraft:blue_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.78,
+    0.4,
+    -2.45
+   ],
+   "to": [
+    0.78,
+    0.6,
+    -1.75
+   ],
+   "block": "minecraft:blue_concrete"
+  },
+  {
+   "from": [
+    -0.78,
+    0.6,
+    -2.46
+   ],
+   "to": [
+    0.78,
+    0.64,
+    -2.3
+   ],
+   "block": "minecraft:blue_concrete",
+   "rotate": [
+    -12,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    0.42,
+    0.36,
+    -2.48
+   ],
+   "to": [
+    0.94,
+    0.5,
+    -2.44
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.46,
+    0.39,
+    -2.5
+   ],
+   "to": [
+    0.92,
+    0.47,
+    -2.47
+   ],
+   "block": "minecraft:red_stained_glass",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.94,
+    0.36,
+    -2.42
+   ],
+   "to": [
+    0.96,
+    0.5,
+    -2.15
+   ],
+   "block": "minecraft:red_stained_glass",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.9,
+    -0.26,
+    -2.52
+   ],
+   "to": [
+    0.9,
+    -0.06,
+    -2.3
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    0.5,
+    -0.24,
+    -2.56
+   ],
+   "to": [
+    0.7,
+    -0.14,
+    -2.5
+   ],
+   "block": "minecraft:iron_block",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.9,
+    0.4,
+    0.62
+   ],
+   "to": [
+    0.9,
+    0.56,
+    0.95
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    -0.3,
+    -0.12,
+    -0.45
+   ],
+   "to": [
+    0.3,
+    0.02,
+    0.25
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    -0.3,
+    0.0,
+    -0.58
+   ],
+   "to": [
+    0.3,
+    0.8,
+    -0.46
+   ],
+   "block": "minecraft:black_concrete",
+   "rotate": [
+    80,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    -0.16,
+    0.4,
+    0.495
+   ],
+   "to": [
+    0.16,
+    0.72,
+    0.545
+   ],
+   "block": "minecraft:gray_concrete",
+   "rotate": [
+    60,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    -0.65,
+    -0.12,
+    -1.55
+   ],
+   "to": [
+    0.65,
+    0.55,
+    -1.25
+   ],
+   "block": "minecraft:black_concrete"
+  },
+  {
+   "from": [
+    -0.7,
+    0.765,
+    0.045
+   ],
+   "to": [
+    0.7,
+    0.815,
+    0.955
+   ],
+   "block": "minecraft:black_stained_glass",
+   "rotate": [
+    39.6,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    0.7,
+    0.75,
+    0.045
+   ],
+   "to": [
+    0.76,
+    0.83,
+    0.955
+   ],
+   "block": "minecraft:blue_concrete",
+   "rotate": [
+    39.6,
+    0,
+    0
+   ],
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.5,
+    1.06,
+    -1.25
+   ],
+   "to": [
+    0.5,
+    1.1,
+    0.17
+   ],
+   "block": "minecraft:tinted_glass"
+  },
+  {
+   "from": [
+    0.5,
+    1.05,
+    -1.27
+   ],
+   "to": [
+    0.76,
+    1.11,
+    0.19
+   ],
+   "block": "minecraft:blue_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.72,
+    0.52,
+    -1.2
+   ],
+   "to": [
+    0.74,
+    1.06,
+    0.2
+   ],
+   "block": "minecraft:black_stained_glass",
+   "mirror": true
+  },
+  {
+   "from": [
+    0.715,
+    0.52,
+    -0.5
+   ],
+   "to": [
+    0.75,
+    1.07,
+    -0.36
+   ],
+   "block": "minecraft:black_concrete",
+   "mirror": true
+  },
+  {
+   "from": [
+    -0.7,
+    0.815,
+    -1.935
+   ],
+   "to": [
+    0.7,
+    0.865,
+    -1.165
+   ],
+   "block": "minecraft:black_stained_glass",
+   "rotate": [
+    -38.7,
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    0.62,
+    0.46,
+    -1.87
+   ],
+   "to": [
+    0.76,
+    0.86,
+    -0.97
+   ],
+   "block": "minecraft:blue_concrete",
+   "rotate": [
+    -38.7,
+    0,
+    0
+   ],
+   "mirror": true
+  },
+  {
+   "from": [
+    0.9,
+    0.54,
+    0.55
+   ],
+   "to": [
+    1.1,
+    0.66,
+    0.7
+   ],
+   "block": "minecraft:blue_concrete",
+   "mirror": true
+  }
+ ]
+}
