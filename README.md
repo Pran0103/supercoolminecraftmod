@@ -39,6 +39,10 @@ The cars and tanks are original designs in the style of their class. They have i
    * Singleplayer/LAN (CurseForge): right-click the modpack → Open Folder → `saves/<world>/datapacks/`
 3. Run `/reload`, or restart. `/datapack list` should show `file/VanillaVehicles.zip`.
 
+## Ready-made server
+
+Download `dist/ServerPack.zip`, unzip it, add a 1.21.x `server.jar`, and run `start.bat` / `start.sh`. The data pack is already installed. See `server-pack/README.txt`.
+
 ## Use
 
 * `/trigger vehicle` opens the menu (works for everyone, no op needed). `/trigger vehicle set <number>` spawns a vehicle where you stand. `/trigger vehicle set 99` removes yours. Each player can have one vehicle at a time.
